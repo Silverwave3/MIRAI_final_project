@@ -10,3 +10,10 @@
 *.csproj
 *.sln
 *.apk
+
+/[Ll]ibrary_old/
+/.utmp/
+/.vscode/
+*.slnx
+ignore.conf
+marks.cm
