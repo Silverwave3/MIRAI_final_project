@@ -1,0 +1,37 @@
+URP Conversion - Low Poly 3D Icons - Pack Lite
+HQP Studios
+
+This asset is set up for the Built-in Render Pipeline by default.
+If you are using the Universal Render Pipeline (URP), the standard in Unity 6 and newer, import the included URP materials from this folder.
+
+Not using URP? The package is not required and can be safely removed to reduce project size.
+
+
+Unity 2022.3 LTS
+----------------
+1. Make sure your project is using URP. Check under Edit > Project Settings > Graphics.
+2. Import the included "URP - Low Poly 3D Icons - Pack Lite.unitypackage" file. Double-click the file, then click Import.
+3. If any materials appear pink, select all materials in the Materials folder, then go to:
+   Edit > Rendering > Materials > Convert Selected Built-in Materials to URP
+4. Open the included demo scene to verify everything is set up correctly.
+5. Your assets are now ready to use with URP.
+
+
+Unity 6 & 6.3
+-------------
+1. Make sure your project is using URP. Check under Edit > Project Settings > Graphics.
+2. Import the included "URP - Low Poly 3D Icons - Pack Lite.unitypackage" file. Double-click the file, then click Import.
+3. If any materials appear pink, go to:
+   Window > Rendering > Render Pipeline Converter
+4. Select Built-in to URP, then enable the Material Upgrade checkbox.
+   (Easy to miss: if this box is not checked, nothing gets converted.)
+5. Click Initialize Converters, then Convert Assets. Each can take about a minute. Back up your project first.
+6. Open the included demo scene to verify everything is set up correctly. Your assets are now ready to use with URP.
+
+
+More detail
+-----------
+For full step-by-step instructions with screenshots, see Document.pdf in the Document folder
+(URP Conversion: page 4 for Unity 2022.3 LTS, page 5 for Unity 6.0 & 6.3).
+
+Need help? Contact HQP Studios via the Unity Asset Store support page.
